@@ -13,5 +13,5 @@ Space / Up to jump. Press **P** to pause and **R** to restart. Your best score i
 ## Project
 
 - Game type: Leap over jungle roots and collect fruit on your endless run.
-- Source: `index.html` (self-contained HTML, CSS, and JavaScript)
+- Source: `index.html` (self-contained browser technologies)
 - License: MIT
